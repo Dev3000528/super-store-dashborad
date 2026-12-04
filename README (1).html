@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Super Store Sales Dashboard – Dev Patel</title>
+<style>
+:root{--red:#D64550;--dark:#4A4A4A;--bg:#CBCBC6;--green:#2E9E4F;--blue:#0078D4;--orange:#F28C28;--card:#fff}
+*{box-sizing:border-box}
+body{margin:0;font-family:Segoe UI,Arial,sans-serif;background:var(--bg);color:#222}
+header{background:var(--dark);color:#fff;text-align:center;padding:40px 20px;border-bottom:6px solid var(--red)}
+header h1{margin:0;font-size:2.4rem;color:#fff;letter-spacing:1px}
+header h1 span{color:var(--red)}
+header p{margin:10px 0 0;color:#ddd}
+.badge{display:inline-block;padding:6px 14px;margin:12px 4px 0;border-radius:4px;color:#fff;font-weight:600;font-size:.85rem}
+main{max-width:1100px;margin:auto;padding:24px}
+section{background:#fff;border-radius:10px;padding:24px;margin-bottom:24px;box-shadow:0 2px 6px rgba(0,0,0,.15)}
+h2{color:var(--red);margin-top:0;border-bottom:3px solid var(--dark);padding-bottom:8px}
+h3{color:var(--dark)}
+img.shot{width:100%;border:3px solid var(--dark);border-radius:8px}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px}
+.kpi{border-radius:10px;color:#fff;padding:20px;text-align:center}
+.kpi small{display:block;opacity:.9;font-weight:600;text-transform:uppercase;letter-spacing:.5px}
+.kpi b{display:block;font-size:2rem;margin-top:8px}
+.k1{background:var(--red)}.k2{background:var(--green)}.k3{background:var(--blue)}.k4{background:var(--orange)}
+table{width:100%;border-collapse:collapse;margin:10px 0;overflow:hidden;border-radius:8px}
+th{background:var(--dark);color:#fff;text-align:left;padding:10px}
+td{padding:10px;border-bottom:1px solid #ddd}
+tr:nth-child(even) td{background:#f4f4f2}
+.good{color:var(--green);font-weight:700}.warn{color:var(--orange);font-weight:700}.bad{color:var(--red);font-weight:700}
+code{background:#eee;color:var(--red);padding:2px 6px;border-radius:4px}
+ul li{margin:6px 0}
+footer{background:var(--dark);color:#fff;text-align:center;padding:24px;border-top:6px solid var(--red)}
+footer b{color:var(--red)}
+</style>
+</head>
+<body>
+<header>
+  <h1>🛒 SUPER<span>STORE</span> SALES DASHBOARD</h1>
+  <p>Interactive Power BI report • Sales • Profit • Quantity • Discount</p>
+  <span class="badge" style="background:#F2C811;color:#000">Power BI</span>
+  <span class="badge" style="background:var(--red)">Interactive Dashboard</span>
+  <span class="badge" style="background:var(--blue)">SUPERSTORE.pbix</span>
+  <span class="badge" style="background:#222">Author: Dev Patel</span>
+</header>
+<main>
+<section>
+  <h2>📌 Project Overview</h2>
+  <p>This project is an interactive Power BI dashboard that analyzes the Superstore sales dataset. It shows company performance and lets the user filter everything by <b>Category</b> and <b>Region</b>.</p>
+</section>
+
+<section>
+  <h2>🖼️ Dashboard Preview</h2>
+  <img class="shot" src="images/dashboard.png" alt="Super Store Dashboard">
+</section>
+
+<section>
+  <h2>📊 KPI Cards</h2>
+  <div class="kpis">
+    <div class="kpi k1"><small>💰 Sum of Sales</small><b>2.30M</b></div>
+    <div class="kpi k2"><small>📈 Sum of Profit</small><b>$286.397K</b></div>
+    <div class="kpi k3"><small>📦 Sum of Quantity</small><b>38K</b></div>
+    <div class="kpi k4"><small>🏷️ Avg of Discount</small><b>0.16</b></div>
+  </div>
+</section>
+
+<section>
+  <h2>🔍 Explanation of SUPERSTORE.pbix</h2>
+  <h3>🗄️ Data source</h3>
+  <ul><li>One table: <code>Superstore DATASET</code></li>
+  <li>Columns used: <code>Sales</code> <code>Profit</code> <code>Quantity</code> <code>Discount</code> <code>Category</code> <code>Region</code></li></ul>
+  <h3>📄 Report page</h3>
+  <ul><li>One page named <b>DASHBORAD</b> (1920 × 1080) with 9 visuals: 1 logo, 4 KPI cards, 2 slicers, 2 charts.</li></ul>
+  <h3>🧩 Visuals used</h3>
+  <table>
+    <tr><th>#</th><th>Visual</th><th>Field(s)</th><th>Purpose</th></tr>
+    <tr><td>1</td><td>Image</td><td>Superstore logo</td><td>Branding</td></tr>
+    <tr><td>2</td><td>Card</td><td>Sum of Sales</td><td>Total revenue</td></tr>
+    <tr><td>3</td><td>Card</td><td>Sum of Profit</td><td>Total profit</td></tr>
+    <tr><td>4</td><td>Card</td><td>Sum of Quantity</td><td>Units sold</td></tr>
+    <tr><td>5</td><td>Card</td><td>Average of Discount</td><td>Average discount</td></tr>
+    <tr><td>6</td><td>Bar chart</td><td>Category + Sum of Sales</td><td>Sales by category</td></tr>
+    <tr><td>7</td><td>Column chart</td><td>Region + Sum of Profit</td><td>Profit by region</td></tr>
+    <tr><td>8</td><td>Slicer</td><td>Category</td><td>Office Supplies / Furniture / Technology</td></tr>
+    <tr><td>9</td><td>Slicer</td><td>Region</td><td>Central / South / East / West</td></tr>
+  </table>
+  <h3>🔄 Interaction</h3>
+  <ul><li>Clicking a Category or Region button filters all cards and charts together.</li><li><b>Select all</b> resets the Category filter.</li></ul>
+  <h3>🎨 Design</h3>
+  <ul><li>Dark grey cards with a red accent matching the logo, light grey background, bold red chart titles.</li></ul>
+</section>
+
+<section>
+  <h2>📈 Key Insights</h2>
+  <table>
+    <tr><th>Category</th><th>Sales</th></tr>
+    <tr><td>🥇 Technology</td><td class="good">0.84M</td></tr>
+    <tr><td>🥈 Furniture</td><td>0.74M</td></tr>
+    <tr><td>🥉 Office Supplies</td><td>0.72M</td></tr>
+  </table>
+  <table>
+    <tr><th>Region</th><th>Profit</th></tr>
+    <tr><td>🥇 West</td><td class="good">$108K</td></tr>
+    <tr><td>🥈 East</td><td class="good">$92K</td></tr>
+    <tr><td>🥉 South</td><td class="warn">$47K</td></tr>
+    <tr><td>⚠️ Central</td><td class="bad">$40K</td></tr>
+  </table>
+  <h3>💡 Takeaways</h3>
+  <ul>
+    <li class="good">Technology is the top-selling category.</li>
+    <li class="good">West and East produce most of the profit.</li>
+    <li class="warn">Central has the lowest profit, so it needs a closer look.</li>
+    <li class="warn">The 16% average discount should be checked against margins.</li>
+  </ul>
+</section>
+
+<section>
+  <h2>🚀 How to Use</h2>
+  <ol><li>Download or clone this repository.</li><li>Open <code>SUPERSTORE.pbix</code> in Power BI Desktop.</li><li>Click the Category or Region buttons to filter the dashboard.</li></ol>
+</section>
+
+<section>
+  <h2>🔧 Possible Improvements</h2>
+  <ul>
+    <li class="bad">Rename the column chart title from "Total of Sales By Category" to "Total Profit By Region".</li>
+    <li class="bad">Format the Profit card as $286K instead of $286.3970217K.</li>
+    <li>Add time-based visuals (Sales by Month/Year) and a Sub-Category breakdown.</li>
+  </ul>
+</section>
+
+<section>
+  <h2>🎥 Video</h2>
+  <p>Watch the dashboard demo here: <a href="https://drive.google.com/drive/folders/1g59Gdv9TOWvJiFWGGVkW9ENZtsmTIEXl" target="_blank" rel="noopener">Open Video Folder on Google Drive</a></p>
+</section>
+</main>
+<footer>Made by <b>Dev Patel</b></footer>
+</body>
+</html>
